@@ -1,0 +1,12 @@
+# 依赖与构建产物
+node_modules/
+dist/
+src-tauri/target/
+
+# 系统与编辑器文件
+.DS_Store
+Thumbs.db
+*.local
+
+# Claude Code 本地配置（不含项目代码）
+.claude/
