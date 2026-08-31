@@ -27,7 +27,7 @@ Tauri 2 · React 19 · TypeScript · Vite · Rust · SQLite（rusqlite，bundled
 
 环境要求：Node.js、Rust（GNU 工具链）、Git Bash（Windows）。
 
-> ⚠️ 本机因系统用户名含中文，Rust 工具链安装在自定义路径（`D:\rust-home` 等，为节省 C 盘空间），必须用项目脚本启动，详见 [CLAUDE.md](CLAUDE.md)。
+> ⚠️ Rust 工具链安装在自定义路径（`D:\rust-home` 等，为节省 C 盘空间），必须用项目脚本启动。
 
 ```bash
 bash dev.sh     # 开发模式运行
@@ -42,4 +42,4 @@ cargo test --release  # 后端单元测试（在 src-tauri/ 目录下；本机�
 
 ## 项目文档
 
-完整产品文档、架构说明与全部决策记录见 [CLAUDE.md](CLAUDE.md)。
+完整产品文档、架构说明与全部决策记录见
